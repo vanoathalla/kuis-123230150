@@ -20,6 +20,19 @@ class _DetailPageState extends State<DetailPage> {
         ),
         backgroundColor: const Color(0xFF1A4D94),
         iconTheme: const IconThemeData(color: Colors.white),
+        actions: [
+          IconButton(
+            icon: Icon(
+              widget.product.isFavorite
+                  ? Icons.favorite
+                  : Icons.favorite_border,
+              color: widget.product.isFavorite ? Colors.red : Colors.white,
+            ),
+            onPressed: () => setState(
+              () => widget.product.isFavorite = !widget.product.isFavorite,
+            ),
+          ),
+        ],
       ),
       body: SingleChildScrollView(
         child: Column(
