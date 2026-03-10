@@ -50,7 +50,7 @@ class _LoginPageState extends State<LoginPage> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Image.asset('logo.png', height: 120),
+                  Image.asset('assets/images/logo.png', height: 150),
                   const SizedBox(height: 30),
                   TextField(
                     controller: _usernameController,
